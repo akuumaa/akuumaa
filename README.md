@@ -14,8 +14,6 @@ I enjoy building software, exploring new technologies, and understanding how thi
 - Embedded Systems & Indoor Localization
 - UI/UX & Interaction Design
 
----
-
 ## Technical Experience
 
 A collection of languages, frameworks, and technologies I've gained experience with through academic, professional, and personal projects.
